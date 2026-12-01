@@ -40,7 +40,7 @@ Key attributes include:
 ## Power BI Dashboard Screenshots
 
 ### 1. Loan Overview Dashboard
-![Loan Overview Dashboard](dashboards/Screenshot%2012.png)
+![Loan Overview Dashboard](Dashboards/Screenshot 2026-11-25 193038.png)
 
 ### 2. Loan Analysis Dashboard
 ![Loan Analysis Dashboard](dashboards/Screenshot%2013.png)
