@@ -37,6 +37,18 @@ Key attributes include:
 
 ## Project Workflow
 
+## Power BI Dashboard Screenshots
+
+### 1. Loan Overview Dashboard
+![Loan Overview Dashboard](dashboards/Screenshot%2012.png)
+
+### 2. Loan Analysis Dashboard
+![Loan Analysis Dashboard](dashboards/Screenshot%2013.png)
+
+### 3. Credit Risk Analysis Dashboard
+![Credit Risk Analysis Dashboard](dashboards/Screenshot%2014.png)
+
+
 ### 1. Data Cleaning and Preparation (Python)
 - Inspected the dataset for missing values and duplicate records.
 - Checked data types and inconsistencies.
