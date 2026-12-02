@@ -40,13 +40,13 @@ Key attributes include:
 ## Power BI Dashboard Screenshots
 
 ### 1. Loan Overview Dashboard
-![Loan Overview Dashboard](Dashboards/Screenshot%2026-11-25%193038.png)
+![Loan Overview Dashboard](Dashboards/Screenshot%202026-11-25%20193038.png)
 
 ### 2. Loan Analysis Dashboard
-![Loan Analysis Dashboard](Dashboards/Screenshot%2026-11-25%195145.png)
+![Loan Analysis Dashboard](Dashboards/Screenshot%202026-11-25%20195145.png)
 
 ### 3. Credit Risk Analysis Dashboard
-![Credit Risk Analysis Dashboard](Dashboards/Screenshot%2026-11-25%195157.png)
+![Credit Risk Analysis Dashboard](Dashboards/Screenshot%202026-11-25%20195157.png)
 
 
 ### 1. Data Cleaning and Preparation (Python)
