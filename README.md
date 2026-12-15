@@ -1,4 +1,4 @@
-# Bank Loan Lending Analysis
+# Bank Loan And Risk Analytics
 
 ## Project Overview
 This project focuses on analyzing bank loan data to evaluate lending performance, borrower characteristics, repayment patterns, and credit risk. Using Python, SQL (MySQL), and Power BI, this project transforms raw loan data into meaningful insights to support better financial decision-making.
