@@ -78,12 +78,30 @@ Key attributes include:
 - Analyzed good loans and bad loans.
 - Explored lending trends across borrower and loan categories.
 
-## Key Findings
+## Key Business Findings
 - Analyzed **38,576 loan records**.
 - Approximately **83.33% of loans were fully paid**.
 - Approximately **13.82% of loans were charged off**.
 - Evaluated loan repayment patterns across different credit grades.
 - Identified borrower and loan characteristics associated with credit risk.
+
+## Business Recommendations
+
+Based on the loan performance and credit risk analysis, the following recommendations can help financial institutions improve lending strategies and minimize potential losses.
+
+- **Strengthen Credit Risk Assessment:** Give additional attention to borrowers with lower credit grades, as they may present a higher risk of loan default.
+
+- **Improve Borrower Evaluation:** Consider annual income, employment length, credit history, and existing credit obligations when evaluating loan applications.
+
+- **Monitor High-Risk Loan Categories:** Regularly track loan performance across credit grades, loan purposes, and other borrower characteristics to identify categories with higher charge-off rates.
+
+- **Implement Risk-Based Lending Strategies:** Adjust lending policies and interest rates based on borrower risk profiles to maintain a balance between loan growth and credit quality.
+
+- **Prioritize Early Risk Detection:** Monitor repayment patterns and identify warning signs of potential defaults to support timely follow-up and collection activities.
+
+- **Optimize Lending Decisions:** Use historical loan performance data and analytical insights to improve loan approval strategies and reduce exposure to high-risk borrowers.
+
+These recommendations can help financial institutions strengthen credit risk management, improve repayment performance, and make more informed lending decisions.
 
 ## Key Skills Demonstrated
 Data Cleaning | Exploratory Data Analysis | Python Programming | SQL Querying | MySQL Database | Data Visualization | Feature Engineering | Power BI | Business Intelligence | Credit Risk Analysis
